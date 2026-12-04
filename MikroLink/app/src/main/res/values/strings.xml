@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MikroLink</string>
+    <string name="app_name_ar">ميكرو لينك</string>
+
+    <!-- الهيدر -->
+    <string name="welcome_back">مرحباً بعودتك،</string>
+
+    <!-- الإحصائيات -->
+    <string name="stat_connected_users">المستخدمون المتصلون</string>
+    <string name="stat_active_boxes">الصناديق العاملة</string>
+
+    <!-- الإجراءات السريعة -->
+    <string name="quick_actions">الإجراءات السريعة</string>
+    <string name="view_all">عرض الكل</string>
+    <string name="action_debts">إدارة الديون</string>
+    <string name="action_cards">إدارة البطاقات</string>
+    <string name="action_pages">إعدادات الصفحات</string>
+    <string name="action_pages_sub">تخصيص الواجهة</string>
+    <string name="action_debts_sub">متابعة مستحقات المشتركين</string>
+    <string name="action_cards_sub">إنشاء وبيع البطاقات</string>
+    <string name="action_scan_sub">فحص حالة الأجهزة</string>
+    <string name="action_scan">فحص الصناديق والمودم</string>
+
+    <!-- نشاط اليوم -->
+    <string name="today_activity">نشاط الشبكة</string>
+    <string name="period_today">اليوم</string>
+    <string name="network_status">حالة الشبكة</string>
+    <string name="legend_online">متصل</string>
+    <string name="legend_offline">غير متصل</string>
+    <string name="uptime_rate">نسبة التشغيل</string>
+
+    <string name="day_sat">السبت</string>
+    <string name="day_sun">الأحد</string>
+    <string name="day_mon">الاثنين</string>
+    <string name="day_tue">الثلاثاء</string>
+    <string name="day_wed">الأربعاء</string>
+    <string name="day_thu">الخميس</string>
+    <string name="day_fri">الجمعة</string>
+
+    <!-- التنبيه -->
+    <string name="alert_important">مهم</string>
+
+    <!-- الشريط السفلي -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_search">بحث</string>
+    <string name="nav_support">الدعم</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="nav_add">إضافة</string>
+
+    <!-- شاشة الدخول -->
+    <string name="login_subtitle">اتصل بجهاز الميكروتك الخاص بك</string>
+    <string name="login_host">العنوان (IP أو Cloud/DDNS)</string>
+    <string name="login_port">المنفذ</string>
+    <string name="login_username">اسم المستخدم</string>
+    <string name="login_password">كلمة المرور</string>
+    <string name="login_tls">اتصال آمن (TLS)</string>
+    <string name="login_trust_all">قبول شهادة الجهاز ذاتية التوقيع</string>
+    <string name="login_trust_all_warning">أقل أمناً: لا يتم التحقق من هوية الجهاز، ويُنصح به فقط على شبكة تثق بها.</string>
+    <string name="login_remember">تذكرني</string>
+    <string name="login_button">دخول</string>
+    <string name="login_connecting">جارِ الاتصال...</string>
+    <string name="login_err_host_empty">أدخل عنوان الجهاز</string>
+    <string name="login_err_port_invalid">منفذ غير صحيح (1 - 65535)</string>
+    <string name="login_err_user_empty">أدخل اسم المستخدم</string>
+
+    <!-- رسائل أخطاء الاتصال (تُستخدم أيضاً في شاشة البداية) -->
+    <string name="err_timeout">تعذّر الوصول إلى الجهاز. تأكد من العنوان والمنفذ واتصال الإنترنت.</string>
+    <string name="err_refused">الجهاز رفض الاتصال. تأكد أن خدمة API مفعّلة على الميكروتك.</string>
+    <string name="err_auth">اسم المستخدم أو كلمة المرور غير صحيحة.</string>
+    <string name="err_unknown_host">تعذّر العثور على العنوان.</string>
+    <string name="err_tls">تعذّر إنشاء اتصال آمن (TLS). تأكد من تفعيل api-ssl والمنفذ 8729، أو فعّل قبول الشهادة ذاتية التوقيع.</string>
+    <string name="err_generic">تعذّر الاتصال بالجهاز. (%1$s)</string>
+
+    <!-- الإعدادات -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_device_section">الجهاز</string>
+    <string name="settings_device_name">اسم الجهاز</string>
+    <string name="settings_device_version">إصدار RouterOS</string>
+    <string name="settings_connection_status">حالة الاتصال</string>
+    <string name="settings_connection_section">بيانات الاتصال</string>
+    <string name="settings_host">العنوان</string>
+    <string name="settings_port">المنفذ</string>
+    <string name="settings_username">المستخدم</string>
+    <string name="settings_secure">اتصال آمن (TLS)</string>
+    <string name="settings_logout">تسجيل الخروج</string>
+    <string name="settings_value_unknown">--</string>
+    <string name="settings_yes">نعم</string>
+    <string name="settings_no">لا</string>
+    <string name="status_connected">متصل</string>
+    <string name="status_connecting">جارِ الاتصال...</string>
+    <string name="status_error">خطأ في الاتصال</string>
+    <string name="status_disconnected">غير متصل</string>
+    <string name="back">رجوع</string>
+
+    <!-- شاشة البداية -->
+    <string name="splash_connecting">جارِ الاتصال بالنظام...</string>
+    <string name="splash_connected">تم الاتصال</string>
+    <string name="splash_failed">تعذّر الاتصال</string>
+    <string name="splash_retry">إعادة المحاولة</string>
+    <string name="splash_edit">تعديل بيانات الاتصال</string>
+    <!-- الخطوة 4: الرئيسية بأرقام حقيقية + مراقبة الاتصال -->
+    <string name="header_device_format">الجهاز: %1$s</string>
+    <string name="value_loading">...</string>
+    <string name="value_unavailable">--</string>
+    <string name="coming_soon">هذه الميزة قادمة قريباً</string>
+    <string name="chart_empty">تُجمع البيانات... سيظهر المخطط بعد عدة ساعات</string>
+    <string name="conn_lost_title">انقطع الاتصال بالميكروتك</string>
+    <string name="conn_waiting">إعادة المحاولة خلال 10 ثوانٍ (المحاولة %1$d من %2$d)</string>
+    <string name="conn_trying">جارِ إعادة الاتصال... (المحاولة %1$d من %2$d)</string>
+    <string name="conn_trying_manual">جارِ إعادة الاتصال...</string>
+    <string name="conn_failed">تعذّر استعادة الاتصال. تأكد من الشبكة وحالة الجهاز.</string>
+    <string name="conn_no_creds">لا توجد بيانات محفوظة لإعادة الاتصال تلقائياً. ارجع لشاشة البداية لإدخالها.</string>
+    <string name="conn_reconnect">إعادة الاتصال</string>
+    <string name="conn_back_splash">العودة لشاشة البداية</string>
+
+    <!-- الخطوة 5: سجلّ العيّنات والنسب الحقيقية -->
+    <string name="uptime_rate_collecting">نسبة التشغيل (تُحسب بعد جمع عيّنات كافية)</string>
+    <string name="percent_format">%1$d%%</string>
+    <string name="delta_today">%1$s اليوم</string>
+    <string name="status_stable">الشبكة مستقرة الآن</string>
+    <string name="status_problems">● توجد مشاكل</string>
+
+    <!-- الخطوة 6: المخطط الحقيقي -->
+    <string name="legend_avg">متوسط المتصلين</string>
+    <string name="legend_peak">الذروة</string>
+    <string name="period_week">الأسبوع</string>
+    <string name="period_dropdown">%1$s ⌄</string>
+    <string name="hour_label">%1$02d</string>
+    <!-- الخطوة 7: التنبيهات الحقيقية -->
+    <string name="alerts_title">التنبيهات</string>
+    <string name="alerts_empty">لا توجد تنبيهات</string>
+    <string name="alert_resolved">تم الحل</string>
+    <string name="alert_sub_format">%1$s • %2$s</string>
+    <string name="alert_all_ok">كل شيء يعمل بشكل طبيعي</string>
+    <string name="alert_all_ok_sub">لا توجد تنبيهات حالياً</string>
+    <string name="alert_unknown_state">لا يمكن التحقق من الحالة حالياً</string>
+    <string name="alert_unknown_state_sub">الاتصال بالميكروتك منقطع</string>
+    <string name="badge_overflow">99+</string>
+    <string name="alert_title_iface">تنبيه: واجهة متوقفة</string>
+    <string name="alert_title_cpu">تنبيه: استهلاك المعالج مرتفع</string>
+    <string name="alert_sub_cpu">المعالج عند %1$d%%</string>
+    <string name="alert_title_mem">تنبيه: الذاكرة الحرة منخفضة</string>
+    <string name="alert_sub_mem">الذاكرة الحرة %1$d%%</string>
+    <string name="alert_title_reboot">تنبيه: أُعيد تشغيل الجهاز</string>
+    <string name="alert_sub_reboot">بدأ الجهاز من جديد</string>
+    <string name="alert_title_unreachable">تنبيه: الميكروتك غير متاح</string>
+    <string name="alert_sub_unreachable">تعذّر الوصول إلى الجهاز</string>
+    <string name="time_ago_now">قبل لحظات</string>
+    <plurals name="time_ago_minutes">
+        <item quantity="zero">قبل %d دقيقة</item>
+        <item quantity="one">قبل دقيقة</item>
+        <item quantity="two">قبل دقيقتين</item>
+        <item quantity="few">قبل %d دقائق</item>
+        <item quantity="many">قبل %d دقيقة</item>
+        <item quantity="other">قبل %d دقيقة</item>
+    </plurals>
+    <plurals name="time_ago_hours">
+        <item quantity="zero">قبل %d ساعة</item>
+        <item quantity="one">قبل ساعة</item>
+        <item quantity="two">قبل ساعتين</item>
+        <item quantity="few">قبل %d ساعات</item>
+        <item quantity="many">قبل %d ساعة</item>
+        <item quantity="other">قبل %d ساعة</item>
+    </plurals>
+    <plurals name="time_ago_days">
+        <item quantity="zero">قبل %d يوم</item>
+        <item quantity="one">قبل يوم</item>
+        <item quantity="two">قبل يومين</item>
+        <item quantity="few">قبل %d أيام</item>
+        <item quantity="many">قبل %d يوماً</item>
+        <item quantity="other">قبل %d يوم</item>
+    </plurals>
+    <string name="notif_channel_name">تنبيهات الشبكة</string>
+    <string name="notif_channel_desc">إشعارات عند ظهور مشكلة في جهاز الميكروتك</string>
+    <string name="notif_perm_title">تفعيل إشعارات التنبيهات؟</string>
+    <string name="notif_perm_message">نرسل لك إشعاراً عند حدوث مشكلة في الميكروتك (واجهة متوقفة، انقطاع، ضغط عالٍ...) حتى لو كان التطبيق مغلقاً.</string>
+    <string name="notif_perm_allow">السماح</string>
+    <string name="notif_perm_later">ليس الآن</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="alert_bg">#F4F7FB</color>
+    <color name="alert_card">#FFFFFF</color>
+    <color name="alert_stroke">#E3E9F2</color>
+    <color name="alert_text_primary">#0A1C3D</color>
+    <color name="alert_warning">#D97706</color>
+    <color name="alert_warning_light">#FEF3C7</color>
+    <color name="alert_success_light">#E8F8EE</color>
+    <color name="alert_neutral_light">#EAF0FB</color>
+</resources>
