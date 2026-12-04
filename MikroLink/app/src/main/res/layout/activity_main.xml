@@ -7,10 +7,14 @@
     android:background="#F4F7FB"
     android:layoutDirection="rtl">
 
-    <ScrollView
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+        android:id="@+id/swipe"
         android:layout_width="match_parent"
         android:layout_height="0dp"
-        android:layout_weight="1"
+        android:layout_weight="1">
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
         android:clipToPadding="false"
         android:fillViewport="true">
         <LinearLayout
@@ -31,7 +35,7 @@
                 android:paddingBottom="16dp">
                 <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
                     <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="MicroLink" android:textColor="#172B4D" android:textSize="20sp" android:textStyle="bold" />
-                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:text="لوحة متابعة الشبكة" android:textColor="#718096" android:textSize="13sp" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:id="@+id/tvHeaderSub" android:text="لوحة متابعة الشبكة" android:textColor="#718096" android:textSize="13sp" />
                 </LinearLayout>
                 <FrameLayout android:layout_width="48dp" android:layout_height="48dp" android:background="@drawable/bg_white_card" android:elevation="2dp">
                     <TextView android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:text="♧" android:textColor="#174EA6" android:textSize="24sp" />
@@ -44,23 +48,44 @@
                 <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
                     <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
                         <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="حالة الاتصال" android:textColor="#718096" android:textSize="13sp" />
-                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="●  غير متصل" android:textColor="#718096" android:textSize="12sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:id="@+id/tvConnState" android:text="●  غير متصل" android:textColor="#718096" android:textSize="12sp" android:textStyle="bold" />
                     </LinearLayout>
-                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="لم يتم الاتصال بجهاز" android:textColor="#172B4D" android:textSize="18sp" android:textStyle="bold" />
-                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="تظهر الإحصاءات بعد الاتصال" android:textColor="#718096" android:textSize="12sp" />
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:id="@+id/tvDeviceName" android:text="لم يتم الاتصال بجهاز" android:textColor="#172B4D" android:textSize="18sp" android:textStyle="bold" />
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:id="@+id/tvDeviceSub" android:text="تظهر الإحصاءات بعد الاتصال" android:textColor="#718096" android:textSize="12sp" />
+                    <Button android:id="@+id/btnRetry" android:layout_width="wrap_content" android:layout_height="40dp" android:layout_marginTop="10dp" android:backgroundTint="#174EA6" android:text="@string/conn_reconnect" android:textColor="#FFFFFF" android:visibility="gone" />
                     <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="14dp" android:layout_marginBottom="12dp" android:background="#E8EDF5" />
                     <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
                         <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
                             <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="المستخدمون المتصلون" android:textColor="#718096" android:textSize="12sp" />
-                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:text="--" android:textColor="#174EA6" android:textSize="28sp" android:textStyle="bold" />
-                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="بانتظار بيانات الجهاز" android:textColor="#12A874" android:textSize="11sp" />
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:id="@+id/tvConnectedUsers" android:text="--" android:textColor="#174EA6" android:textSize="28sp" android:textStyle="bold" />
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:id="@+id/tvConnectedUsersNote" android:text="بانتظار بيانات الجهاز" android:textColor="#12A874" android:textSize="11sp" />
                         </LinearLayout>
                         <View android:layout_width="1dp" android:layout_height="58dp" android:layout_marginHorizontal="12dp" android:background="#E8EDF5" />
                         <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
                             <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="النقاط النشطة" android:textColor="#718096" android:textSize="12sp" />
-                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:text="--" android:textColor="#174EA6" android:textSize="28sp" android:textStyle="bold" />
-                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="لا توجد بيانات بعد" android:textColor="#12A874" android:textSize="11sp" />
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:id="@+id/tvActiveBoxes" android:text="--" android:textColor="#174EA6" android:textSize="28sp" android:textStyle="bold" />
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:id="@+id/tvActiveBoxesNote" android:text="لا توجد بيانات بعد" android:textColor="#12A874" android:textSize="11sp" />
                         </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:text="@string/sys_title" android:textColor="#172B4D" android:textSize="16sp" android:textStyle="bold" />
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="9dp"
+                app:cardBackgroundColor="#FFFFFF" app:cardCornerRadius="18dp" app:cardElevation="1dp" app:strokeColor="#E8EDF5" app:strokeWidth="1dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="16dp">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sys_cpu" android:textColor="#718096" android:textSize="12sp" />
+                        <TextView android:id="@+id/tvCpu" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:text="--" android:textColor="#172B4D" android:textSize="20sp" android:textStyle="bold" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sys_memory" android:textColor="#718096" android:textSize="12sp" />
+                        <TextView android:id="@+id/tvMemory" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:text="--" android:textColor="#172B4D" android:textSize="20sp" android:textStyle="bold" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1.4" android:orientation="vertical">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sys_uptime" android:textColor="#718096" android:textSize="12sp" />
+                        <TextView android:id="@+id/tvUptime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:text="--" android:textColor="#172B4D" android:textSize="16sp" android:textStyle="bold" />
                     </LinearLayout>
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
@@ -90,11 +115,12 @@
             </com.google.android.material.card.MaterialCardView>
         </LinearLayout>
     </ScrollView>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
 
     <LinearLayout android:layout_width="match_parent" android:layout_height="62dp" android:background="#FFFFFF" android:elevation="8dp" android:gravity="center" android:orientation="horizontal">
         <TextView android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:text="⌂\nالرئيسية" android:textColor="#174EA6" android:textSize="11sp" android:textStyle="bold" />
         <TextView android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:text="◉\nالأجهزة" android:textColor="#8795A8" android:textSize="11sp" />
         <TextView android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:text="⌕\nبحث" android:textColor="#8795A8" android:textSize="11sp" />
-        <TextView android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:text="⚙\nالإعدادات" android:textColor="#8795A8" android:textSize="11sp" />
+        <TextView android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:id="@+id/navSettings" android:text="⚙\nالإعدادات" android:textColor="#8795A8" android:textSize="11sp" />
     </LinearLayout>
 </LinearLayout>

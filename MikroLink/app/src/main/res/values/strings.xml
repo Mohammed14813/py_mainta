@@ -177,4 +177,14 @@
     <string name="notif_perm_message">نرسل لك إشعاراً عند حدوث مشكلة في الميكروتك (واجهة متوقفة، انقطاع، ضغط عالٍ...) حتى لو كان التطبيق مغلقاً.</string>
     <string name="notif_perm_allow">السماح</string>
     <string name="notif_perm_later">ليس الآن</string>
+    <!-- بيانات النظام الحقيقية -->
+    <string name="sys_title">بيانات النظام</string>
+    <string name="sys_cpu">المعالج</string>
+    <string name="sys_memory">الذاكرة</string>
+    <string name="sys_uptime">مدة التشغيل</string>
+    <string name="hotspot_unavailable">خدمة الهوتسبوت غير متاحة على هذا الجهاز</string>
+    <string name="users_note_live">من جلسات الهوتسبوت النشطة</string>
+    <string name="boxes_note_live">بروفايلات لها مستخدم متصل</string>
+    <string name="settings_dialog_info">الجهاز: %1$s\nالإصدار: %2$s\nالعنوان: %3$s:%4$d\nالمستخدم: %5$s</string>
+    <string name="uptime_format">%1$s</string>
 </resources>
