@@ -1,8 +1,13 @@
 <resources>
     <color name="navy">#0C2349</color>
     <color name="blue">#174EA6</color>
+    <color name="primary_dark">#0A1C3D</color>
+    <color name="primary_blue">#1E5BE0</color>
     <color name="cyan">#16B8CE</color>
     <color name="green">#12A874</color>
+    <color name="success">#22C55E</color>
+    <color name="danger">#EF4444</color>
+    <color name="text_secondary">#718096</color>
     <color name="ink">#172B4D</color>
     <color name="muted">#718096</color>
     <color name="page">#F4F7FB</color>
