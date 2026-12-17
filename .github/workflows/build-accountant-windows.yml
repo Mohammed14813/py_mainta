@@ -1,0 +1,36 @@
+name: Build Accountant Desktop for Windows
+on:
+  push:
+    branches: [backup-schedule-retention]
+    paths:
+      - 'accountant_desktop_latest.zip'
+      - '.github/workflows/build-accountant-windows.yml'
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Extract source
+        shell: pwsh
+        run: Expand-Archive -Path accountant_desktop_latest.zip -DestinationPath . -Force
+      - name: Install build dependencies
+        run: python -m pip install -r accountant_desktop/requirements-build.txt
+      - name: Run tests
+        working-directory: accountant_desktop
+        env:
+          QT_QPA_PLATFORM: offscreen
+        run: python -m unittest tests.test_core tests.test_docs
+      - name: Build Windows application
+        working-directory: accountant_desktop
+        run: python -m PyInstaller build/accountant.spec --noconfirm --clean
+      - name: Package application
+        shell: pwsh
+        run: Compress-Archive -Path accountant_desktop/dist/Accountant -DestinationPath accountant-desktop-windows.zip -Force
+      - uses: actions/upload-artifact@v4
+        with:
+          name: accountant-desktop-windows
+          path: accountant-desktop-windows.zip
+          if-no-files-found: error
